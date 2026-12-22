@@ -1,8 +1,8 @@
 class Nhs < Formula
   desc "Command-line interface for NHS England data"
   homepage "https://nhs-rust.github.io/"
-  url "https://github.com/nhs-rust/nhs-rust/archive/refs/tags/nhs-cli-v0.0.1.tar.gz"
-  sha256 "eea97031c6cc63b0b2534bd100438abae79e785ad5b2d8b00f169557625ba368"
+  url "https://github.com/nhs-rust/nhs-rust/archive/refs/tags/nhs-cli-v0.0.2.tar.gz"
+  sha256 "f65659715ddf72885dda492dc7118585974818ed41cb6107ed7c2679f4f2998e"
   license any_of: ["MIT", "Apache-2.0", "GPL-2.0-only", "GPL-3.0-only", "BSD-3-Clause"]
   head "https://github.com/nhs-rust/nhs-rust.git", branch: "main"
 
