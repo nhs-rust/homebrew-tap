@@ -10,23 +10,23 @@ class Nhs < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/nhs-rust/nhs-rust/releases/download/nhs-cli-v0.1.0/nhs-0.1.0-aarch64-apple-darwin.tar.gz"
-      sha256 "1397963a3bb54727413b2464c2b91d6fc2889fc1df3c877adc17f24db624ba85"
+      url "https://github.com/nhs-rust/nhs-rust/releases/download/nhs-cli-v0.1.1/nhs-0.1.1-aarch64-apple-darwin.tar.gz"
+      sha256 "0531d5522acc93f295718c70ad205d1cfd11b95d969928e7d2e4c58e28bf7a30"
     end
     on_intel do
-      url "https://github.com/nhs-rust/nhs-rust/releases/download/nhs-cli-v0.1.0/nhs-0.1.0-x86_64-apple-darwin.tar.gz"
-      sha256 "fbac999f8220ac91d61f95b1b9864f4f57c77126a34cd3daee0fd6f486c01010"
+      url "https://github.com/nhs-rust/nhs-rust/releases/download/nhs-cli-v0.1.1/nhs-0.1.1-x86_64-apple-darwin.tar.gz"
+      sha256 "1411e94bde7313e9e1f25e20f364034416850896efa8b1f4f14650536d34385c"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/nhs-rust/nhs-rust/releases/download/nhs-cli-v0.1.0/nhs-0.1.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "97565f0e706fdcc5985ea2de43608fd0d281dd665715259ceb2cb4b896bd6873"
+      url "https://github.com/nhs-rust/nhs-rust/releases/download/nhs-cli-v0.1.1/nhs-0.1.1-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "bd6f35b687ecd1dd1c2db79a2b7821ad726639d04728afc8db6ef75eed019f3a"
     end
     on_intel do
-      url "https://github.com/nhs-rust/nhs-rust/releases/download/nhs-cli-v0.1.0/nhs-0.1.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "be091f72e591642f55112ca76eaeb05e2cb1df66c6e33c4ff1a302741a1b6a6e"
+      url "https://github.com/nhs-rust/nhs-rust/releases/download/nhs-cli-v0.1.1/nhs-0.1.1-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "8ca87ce9801f9ed497daac62191764443c81073331971fe625a74a5d8d36d59e"
     end
   end
 
