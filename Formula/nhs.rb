@@ -4,11 +4,11 @@ class Nhs < Formula
   license any_of: ["MIT", "Apache-2.0", "GPL-2.0-only", "GPL-3.0-only", "BSD-3-Clause"]
 
   bottle do
-    root_url "https://github.com/nhs-rust/homebrew-tap/releases/download/nhs-0.2.2"
-    sha256 cellar: :any_skip_relocation, arm64_big_sur: "ebe005450bf28bc0f3b0b0c2ef0f768f140d5f4ea7882eabcc866b30c4f447ce"
-    sha256 cellar: :any_skip_relocation, big_sur:       "3b19f28c7f404e1417d23ce76ae8e6c8baca9263f7b796ffe5fd168a53a864f0"
-    sha256 cellar: :any_skip_relocation, arm64_linux:   "fc2ee66a60b021190e24c6c1ae49e6c4ef4d0875ad135dfc5cd2d45cf2c0708f"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:  "24ac04e9f6a74dda8cfd89483d25ef9371fb9205be8cb463067ca18e7091a560"
+    root_url "https://github.com/nhs-rust/homebrew-tap/releases/download/nhs-0.2.3"
+    sha256 cellar: :any_skip_relocation, arm64_big_sur: "4ea665fc86410af62570e014aea9159f8db830846ba0e4584a12ee62fc7ba843"
+    sha256 cellar: :any_skip_relocation, big_sur:       "4c66b5780e302b0b78a63eb1a624419446ad710422a427819fb9b0d42a30ff46"
+    sha256 cellar: :any_skip_relocation, arm64_linux:   "bc711b3bdd684eb8fb172b45b78b69c8b2999f9c38f2c7e1203cf309292a01d4"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "02f8b423a042784131c81276b73f5ea8ae12ea41825607b28ba4f6696953b627"
   end
 
   head do
@@ -18,23 +18,23 @@ class Nhs < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/nhs-rust/nhs-rust/releases/download/nhs-cli-v0.2.2/nhs-0.2.2-aarch64-apple-darwin.tar.gz"
-      sha256 "5d37aadc58a578c0586403130cd3ee9b3a29359c23ba21c84f5099647789d21c"
+      url "https://github.com/nhs-rust/nhs-rust/releases/download/nhs-cli-v0.2.3/nhs-0.2.3-aarch64-apple-darwin.tar.gz"
+      sha256 "501e35cfc7d5ea3acadea3649dc7ad55afd2b3da419acc4be8649118b1d9f7f9"
     end
     on_intel do
-      url "https://github.com/nhs-rust/nhs-rust/releases/download/nhs-cli-v0.2.2/nhs-0.2.2-x86_64-apple-darwin.tar.gz"
-      sha256 "27627bf91777a0f8b70d38547d8f501e99b41b8c4f571b5a3d00f9835554d6f1"
+      url "https://github.com/nhs-rust/nhs-rust/releases/download/nhs-cli-v0.2.3/nhs-0.2.3-x86_64-apple-darwin.tar.gz"
+      sha256 "a1f9e7a33ce72a8f39c3e01c1c3aaf691031cf5b2dc4c72a314372ebf626ad23"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/nhs-rust/nhs-rust/releases/download/nhs-cli-v0.2.2/nhs-0.2.2-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "e61f96f30fa3a96418d8f65746539549281b8b00408a28553fcdb1acdc220e96"
+      url "https://github.com/nhs-rust/nhs-rust/releases/download/nhs-cli-v0.2.3/nhs-0.2.3-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "31aec9744326032fe2e29267f09a88fe86cd665edd1653015cb0d02a7c75ede9"
     end
     on_intel do
-      url "https://github.com/nhs-rust/nhs-rust/releases/download/nhs-cli-v0.2.2/nhs-0.2.2-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "6923618acf04fcac9d22655291a7aa98fcb87c2e66dcf074476b14e51e137e17"
+      url "https://github.com/nhs-rust/nhs-rust/releases/download/nhs-cli-v0.2.3/nhs-0.2.3-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "ddf471eeb6cabb3cb857ef239b32a4ca049f34446d1c799f26324518863c952f"
     end
   end
 
